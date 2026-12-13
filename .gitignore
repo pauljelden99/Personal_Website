@@ -1,0 +1,21 @@
+# Lokale WordPress-Kopie (Core, Datenbank, Uploads, wp-config mit Schlüsseln)
+# Nur das eigene Router-Skript für den PHP-Server wird versioniert.
+/wp-local/*
+!/wp-local/router.php
+
+# Gebaute Theme-Pakete (werden aus theme/pj-laufcoaching erzeugt)
+*.zip
+
+# Logs und Umgebungsdateien
+*.log
+.env
+.env.*
+
+# System- und Editor-Dateien
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
