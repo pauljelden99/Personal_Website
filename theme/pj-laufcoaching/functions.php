@@ -216,7 +216,7 @@ function pj_get_option( $key ) {
 		'email'               => 'paul.jelden.coaching@gmail.com',
 		'instagram'           => '',
 		// Trainingsanalyse- und Planungsplattform – URL hier eintragen (z. B. https://…)
-		'planning_url'        => '',
+		'planning_url'        => 'https://www.traqqed.de',
 		'planning_name'       => 'Lauftrainer',
 	);
 	if ( 'en' === pj_lang() && isset( $defaults[ $key . '_en' ] ) ) {
